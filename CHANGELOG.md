@@ -15,7 +15,7 @@ All notable changes to this project are documented here. The format follows
 - **rusqlite 0.41.0** (was 0.40.2) brings the bundled SQLite of `libsqlite3-sys` 0.39.1, which fixes
   CVE-2026-119375 (RUSTSEC-2026-0459).
 - **serde_json 1.0.157** fixes RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659;
-  **url 2.5.9** fixes RUSTSEC-2026-0592.
+  **url 2.5.9** fixes RUSTSEC-2026-0592; **rustix 1.1.6** fixes RUSTSEC-2026-0486.
 - **cookie 0.18.3** fixes RUSTSEC-2026-0594 (repeated private-cookie nonces after a fork). The old
   cookie 0.16.2 stays in the lockfile for the end-to-end tests only (`webdriver`), without the affected
   `private` feature; `deny.toml` records that with a review date.
