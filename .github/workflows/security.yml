@@ -30,8 +30,8 @@ jobs:
       - uses: taiki-e/install-action@1e29709c0ec63babbe8f266397a465f29a825f91 # v2.87.31
         with:
           tool: cargo-audit@0.22.2
-      # The one accepted advisory is documented with a reason and review date in deny.toml.
-      - run: cargo audit --deny warnings --ignore RUSTSEC-2024-0436
+      # The accepted advisories are documented with a reason and review date in deny.toml.
+      - run: cargo audit --deny warnings --ignore RUSTSEC-2024-0436 --ignore RUSTSEC-2026-0594
 
   secrets:
     name: gitleaks (full history)

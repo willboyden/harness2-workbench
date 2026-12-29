@@ -2,15 +2,3 @@
 # (docs/SUPPLY-CHAIN.md). The only accepted reason is a security fix: a release that fixes a
 # RustSec advisory always wins over the cooldown. Each entry expires once the release is old
 # enough to pass on its own; `cargo xtask cooldown` reports stale entries.
-
-[[exception]]
-crate = "rmcp"
-version = "3.9.0"
-reason = "fixes RUSTSEC-2026-0457, RUSTSEC-2026-0461, RUSTSEC-2026-0462"
-expires = "2026-11-19"
-
-[[exception]]
-crate = "rmcp-macros"
-version = "3.9.0"
-reason = "released with rmcp 3.9.0 (RUSTSEC-2026-0457, RUSTSEC-2026-0461, RUSTSEC-2026-0462); rmcp requires the same version"
-expires = "2026-11-19"

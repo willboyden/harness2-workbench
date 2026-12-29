@@ -19,6 +19,10 @@ ignore = [
     # Archived-as-finished proc-macro pulled in by leptos -> either_of. Compile time only, no
     # known vulnerability, no maintained drop-in that leptos accepts. Re-check: 2027-01-31.
     { id = "RUSTSEC-2024-0436", reason = "compile-time macro via leptos; no vulnerability; review 2027-01-31" },
+    # cookie 0.16.2 arrives only through webdriver 0.54 <- fantoccini 0.22 in the end-to-end test crate
+    # h2w-e2e (never shipped). The advisory is in the `private` feature, which webdriver does not enable
+    # (default-features = false), and no fixed 0.16.x exists. Added 2026-12-28. Re-check: 2027-01-31.
+    { id = "RUSTSEC-2026-0594", reason = "cookie 0.16 `private` feature not compiled; test-only via fantoccini; review 2027-01-31" },
 ]
 
 [licenses]
